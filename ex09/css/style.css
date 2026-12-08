@@ -1,0 +1,169 @@
+/* Bài 09 - Trang hồ sơ cá nhân (CV Online) */
+
+:root {
+    --mau-xanh: #1565C0;
+    --mau-xanh-dam: #0D3F7A;
+    --mau-vien: #E3EBF5;
+    --rong-the: 860px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #F0F4F9;
+    color: #333333;
+    font-family: "Times New Roman", "Segoe UI", serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Thẻ CV: 2 cột 280px + 1fr, bo góc 12px */
+.the-cv {
+    width: var(--rong-the);
+    max-width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Cột trái: nền xanh chuyển sắc, chữ trắng, canh giữa */
+.cot-trai {
+    padding: 28px 22px;
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/* Avatar chữ tròn thay cho ảnh */
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 16px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    color: var(--mau-xanh);
+    border-radius: 50%;
+    font-size: 34px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cot-trai h1 {
+    margin: 0 0 4px 0;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.chuc-danh {
+    margin: 0 0 22px 0;
+    font-size: 13px;
+    color: #D6E4F5;
+}
+
+/* Danh sách liên hệ: canh trái */
+.lien-he {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    font-size: 13px;
+}
+
+.lien-he li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    line-height: 1.35;
+}
+
+.lien-he svg {
+    flex: 0 0 14px;
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: #CBDDF3;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Cột phải: nền trắng, nội dung chi tiết */
+.cot-phai {
+    padding: 28px 32px;
+}
+
+.cot-phai section {
+    margin-bottom: 22px;
+}
+
+.cot-phai section:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    margin: 0 0 10px 0;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--mau-vien);
+    color: var(--mau-xanh);
+    font-size: 15px;
+    text-align: left;
+}
+
+.cot-phai p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #444444;
+}
+
+/* Thẻ kỹ năng dạng viên thuốc */
+.ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ky-nang li {
+    padding: 3px 12px;
+    background-color: #F7FAFE;
+    border: 1px solid #C9D8EC;
+    border-radius: 999px;
+    color: #1F3A5F;
+    font-size: 12.5px;
+}
+
+.lien-ket {
+    color: var(--mau-xanh);
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 18px 10px;
+    }
+
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        padding: 24px 18px;
+    }
+
+    .cot-phai {
+        padding: 20px 20px;
+    }
+}
