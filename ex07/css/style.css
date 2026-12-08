@@ -1,0 +1,126 @@
+/* Bài 07 - Trang khuyến mãi dầu gói Double Rich */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #ffffff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #000000;
+}
+
+/* Khung trang: rộng 860px, bo góc, đổ bóng mờ */
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Đại tiêu đề: nền đỏ, chữ trắng, canh giữa */
+header {
+  background: #c8102e;
+  color: #ffffff;
+  padding: 14px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Dải tiêu đề phụ: nền hồng nhạt, chữ đỏ, đậm, canh giữa */
+.dai-phu {
+  background: #fbe3e8;
+  color: #c8102e;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+}
+
+/* Thân bài: 2 cột, đường kẻ dọc 1px ở giữa */
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  padding: 22px 26px 26px;
+}
+
+.vach-doc {
+  background: #e0aeb9;
+}
+
+.cot-trai {
+  padding-right: 20px;
+}
+
+.cot-phai {
+  padding-left: 20px;
+  align-self: center;
+}
+
+.cot-trai img {
+  float: right;
+  width: 132px;
+  height: auto;
+  margin: 0 0 8px 14px;
+}
+
+/* Nhãn mục: ô vuông rỗng + chữ đỏ đậm */
+.muc {
+  margin: 0 0 6px;
+  color: #c8102e;
+  font-weight: 700;
+}
+
+.o-vuong {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid #c8102e;
+  margin-right: 6px;
+  vertical-align: 1px;
+}
+
+ul.cham {
+  margin: 0 0 14px;
+  padding-left: 18px;
+}
+
+ul.cham li {
+  margin-bottom: 6px;
+}
+
+.nhan {
+  color: #c8102e;
+  font-weight: 700;
+}
+
+@media (max-width: 680px) {
+  .than-bai {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .vach-doc {
+    height: 1px;
+    margin: 12px 0;
+  }
+
+  .cot-trai {
+    padding-right: 0;
+  }
+
+  .cot-phai {
+    padding-left: 0;
+  }
+}
