@@ -1,126 +1,142 @@
 /* Bài 07 - Trang khuyến mãi dầu gói Double Rich */
 
+:root {
+    --mau-do: #C8102E;
+    --mau-hong-nhat: #FBE3E8;
+    --mau-vach-doc: #E0AEB9;
+    --rong-khung: 860px;
+}
+
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  padding: 32px 16px;
-  background: #ffffff;
-  font-family: "Times New Roman", Times, serif;
-  font-size: 14px;
-  line-height: 1.45;
-  color: #000000;
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #FFFFFF;
+    color: #222222;
+    font-family: "Times New Roman", "Segoe UI", serif;
+    font-size: 14px;
+    line-height: 1.45;
 }
 
 /* Khung trang: rộng 860px, bo góc, đổ bóng mờ */
 .khung-km {
-  width: 860px;
-  max-width: 100%;
-  margin: 0 auto;
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
-  overflow: hidden;
+    width: var(--rong-khung);
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
 }
 
 /* Đại tiêu đề: nền đỏ, chữ trắng, canh giữa */
 header {
-  background: #c8102e;
-  color: #ffffff;
-  padding: 14px;
-  text-align: center;
+    background-color: var(--mau-do);
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
 }
 
 header h1 {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 700;
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
 }
 
 /* Dải tiêu đề phụ: nền hồng nhạt, chữ đỏ, đậm, canh giữa */
 .dai-phu {
-  background: #fbe3e8;
-  color: #c8102e;
-  font-weight: 700;
-  padding: 7px;
-  text-align: center;
+    background-color: var(--mau-hong-nhat);
+    color: var(--mau-do);
+    font-weight: bold;
+    padding: 7px;
+    text-align: center;
 }
 
 /* Thân bài: 2 cột, đường kẻ dọc 1px ở giữa */
 .than-bai {
-  display: grid;
-  grid-template-columns: 1fr 1px 1fr;
-  padding: 22px 26px 26px;
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    padding: 22px 26px 26px;
 }
 
 .vach-doc {
-  background: #e0aeb9;
+    background-color: var(--mau-vach-doc);
 }
 
 .cot-trai {
-  padding-right: 20px;
+    padding-right: 20px;
 }
 
 .cot-phai {
-  padding-left: 20px;
-  align-self: center;
+    padding-left: 20px;
+    align-self: center;
 }
 
 .cot-trai img {
-  float: right;
-  width: 132px;
-  height: auto;
-  margin: 0 0 8px 14px;
+    float: right;
+    width: 132px;
+    height: auto;
+    margin: 0 0 8px 14px;
 }
 
 /* Nhãn mục: ô vuông rỗng + chữ đỏ đậm */
 .muc {
-  margin: 0 0 6px;
-  color: #c8102e;
-  font-weight: 700;
+    margin: 0 0 6px 0;
+    color: var(--mau-do);
+    font-size: 14px;
+    font-weight: bold;
 }
 
 .o-vuong {
-  display: inline-block;
-  width: 9px;
-  height: 9px;
-  border: 1.5px solid #c8102e;
-  margin-right: 6px;
-  vertical-align: 1px;
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border: 1.5px solid var(--mau-do);
+    margin-right: 6px;
+    vertical-align: 1px;
 }
 
 ul.cham {
-  margin: 0 0 14px;
-  padding-left: 18px;
+    margin: 0 0 14px 0;
+    padding-left: 18px;
 }
 
 ul.cham li {
-  margin-bottom: 6px;
+    margin-bottom: 6px;
 }
 
 .nhan {
-  color: #c8102e;
-  font-weight: 700;
+    color: var(--mau-do);
+    font-weight: bold;
 }
 
-@media (max-width: 680px) {
-  .than-bai {
-    grid-template-columns: 1fr;
-    padding: 18px;
-  }
+@media screen and (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
 
-  .vach-doc {
-    height: 1px;
-    margin: 12px 0;
-  }
+    .than-bai {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
 
-  .cot-trai {
-    padding-right: 0;
-  }
+    .vach-doc {
+        height: 1px;
+        margin: 12px 0;
+    }
 
-  .cot-phai {
-    padding-left: 0;
-  }
+    .cot-trai {
+        padding-right: 0;
+    }
+
+    .cot-phai {
+        padding-left: 0;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
 }
