@@ -1,0 +1,115 @@
+/* ============================
+   Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột
+   ============================ */
+
+:root {
+    --mau-cam: #E65100;
+    --mau-xanh-la: #2E7D32;
+    --mau-nen-phu: #f4fbf4;
+    --rong-bao: 900px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #fdfaf5;
+    color: #222222;
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+.bao {
+    max-width: var(--rong-bao);
+    margin: 0 auto;
+}
+
+/* --- Tiêu đề 2 dòng --- */
+
+h1 {
+    margin: 0 0 18px;
+    color: var(--mau-cam);
+    font-size: 30px;
+}
+
+h1 span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+/* --- Khung bài báo 2 cột --- */
+
+.cot-bai {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+.noi-dung p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+.cot-bai p:first-of-type::first-letter {
+    color: var(--mau-cam);
+    font-size: 3rem;
+    line-height: 0.9;
+    padding-right: 4px;
+}
+
+.anh-bai {
+    margin: 0;
+}
+
+.anh-bai img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* --- Hộp phụ "Hương vị miền Nam" --- */
+
+.hop-phu {
+    margin-top: 20px;
+    padding: 16px 20px;
+    border: 2px solid var(--mau-xanh-la);
+    border-radius: 8px;
+    background-color: var(--mau-nen-phu);
+}
+
+.hop-phu h2 {
+    margin: 0 0 12px;
+    color: var(--mau-xanh-la);
+    font-size: 18px;
+    font-style: italic;
+}
+
+.hop-phu ul {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 32px;
+}
+
+.hop-phu li {
+    margin-bottom: 6px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* --- Màn hình nhỏ --- */
+
+@media screen and (max-width: 600px) {
+    .cot-bai {
+        grid-template-columns: 1fr;
+    }
+
+    .hop-phu ul {
+        columns: 1;
+    }
+}
