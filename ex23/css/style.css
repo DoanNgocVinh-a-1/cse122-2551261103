@@ -1,0 +1,86 @@
+:root {
+    --mau-chu: #1e293b;
+    --mau-phu: rgba(0, 0, 0, 0.75);
+    --cao-anh: 180px;
+    --bo-goc-o: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px 48px;
+    background-image: linear-gradient(180deg, #e8edfb, #f7f8fc 45%);
+    color: var(--mau-chu);
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+.dau-trang {
+    margin-bottom: 26px;
+    text-align: center;
+}
+
+.dau-trang h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+}
+
+.dau-trang p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.o-anh {
+    position: relative;
+    margin: 0;
+    border-radius: var(--bo-goc-o);
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+}
+
+.o-anh img {
+    display: block;
+    width: 100%;
+    height: var(--cao-anh);
+    object-fit: cover;
+    transform: scale(1.02);
+    transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+    transform: scale(1.12);
+}
+
+.lop-phu {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 10px 14px;
+    background-image: linear-gradient(transparent, var(--mau-phu));
+    color: #ffffff;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 20px 12px 32px;
+    }
+
+    .dau-trang h1 {
+        font-size: 22px;
+    }
+
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
