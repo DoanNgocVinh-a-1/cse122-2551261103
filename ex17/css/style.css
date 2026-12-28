@@ -1,0 +1,136 @@
+/* ============================
+   Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+   ============================ */
+
+:root {
+    --mau-cam-cam: #c2410c;
+    --mau-vien-khung: #fed7aa;
+    --mau-nen-kem: #fff7ed;
+    --mau-vien-input: #e5e7eb;
+    --mau-do-loi: #dc2626;
+    --mau-nen-loi: #fef2f2;
+    --mau-xanh-dung: #16a34a;
+    --rong-bieu-mau: 560px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: var(--mau-nen-kem);
+    color: #222222;
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+/* --- Khung biểu mẫu --- */
+
+.the-dk {
+    width: var(--rong-bieu-mau);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid var(--mau-vien-khung);
+    border-radius: 12px;
+}
+
+.the-dk h1 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--mau-cam-cam);
+}
+
+.mo-ta {
+    margin: 6px 0 20px;
+    font-size: 15px;
+    color: #9ca3af;
+}
+
+.truong {
+    margin-bottom: 14px;
+}
+
+.truong label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #374151;
+}
+
+.truong input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid var(--mau-vien-input);
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    background-color: #ffffff;
+}
+
+.truong input:focus {
+    outline: none;
+    border-color: var(--mau-cam-cam);
+}
+
+/* --- Trạng thái lỗi / hợp lệ --- */
+
+.truong input.loi {
+    border: 2px solid var(--mau-do-loi);
+    background-color: var(--mau-nen-loi);
+}
+
+.truong input.ok {
+    border: 2px solid var(--mau-xanh-dung);
+    background-color: #ffffff;
+}
+
+.tb {
+    min-height: 20px;
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.tb.loi {
+    color: var(--mau-do-loi);
+}
+
+.tb.ok {
+    color: var(--mau-xanh-dung);
+}
+
+/* --- Nút gửi --- */
+
+.nut-dang-ky {
+    width: 100%;
+    margin-top: 8px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--mau-cam-cam);
+    color: #ffffff;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+    background-color: #9a3412;
+}
+
+.ket-luan {
+    margin: 12px 0 0;
+    min-height: 20px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.ket-luan.ok {
+    color: var(--mau-xanh-dung);
+}
+
+.ket-luan.loi {
+    color: var(--mau-do-loi);
+}
