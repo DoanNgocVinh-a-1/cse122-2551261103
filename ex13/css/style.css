@@ -1,0 +1,73 @@
+/* ============================
+   Bài 13: Đồng hồ số điện tử thời gian thực (setInterval)
+   ============================ */
+
+:root {
+    --mau-den-led: #000000;
+    --mau-nen-trang: #ffffff;
+    --mau-nen-hop: #eef1f5;
+    --mau-do-chao: #c62828;
+    --cao-chu-so: 52px;
+    --rong-toi-da: 640px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: #e9edf2;
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+.khung-bai {
+    width: var(--rong-toi-da);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 18px;
+    background-color: var(--mau-nen-hop);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Khung đồng hồ LED --- */
+
+.dong-ho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 14px;
+    background-color: var(--mau-den-led);
+    border-radius: 8px;
+}
+
+.dong-ho img {
+    height: var(--cao-chu-so);
+    display: block;
+}
+
+/* --- Hộp lời chào --- */
+
+.chao {
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-do-chao);
+    font-style: italic;
+    font-size: 22px;
+    padding: 10px 24px;
+    margin: 28px auto;
+    width: fit-content;
+    border-radius: 6px;
+}
+
+@media screen and (max-width: 600px) {
+    .dong-ho img {
+        height: 34px;
+    }
+
+    .chao {
+        font-size: 18px;
+    }
+}
