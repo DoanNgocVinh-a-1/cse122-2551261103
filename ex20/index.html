@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="thi-nghiem">
+        <h1 class="tieu-de">Phòng thí nghiệm hiệu ứng ảnh</h1>
+
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-gray" checked>
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-xray">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-invert">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-fliph">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-flipv">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-glow">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-shadow">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-bold">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-drop">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-blur">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-wave">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-mask">
+        <input class="lua-chon" type="radio" name="hieu-ung" id="h-alpha">
+
+        <div class="khung-anh">
+            <img class="anh-hoa" src="images/hoahong.gif" alt="Hoa hồng">
+            <p class="chu-nghe">Special For You</p>
+        </div>
+
+        <div class="thanh-nut">
+            <label class="nut" for="h-gray">Gray</label>
+            <label class="nut" for="h-xray">Xray</label>
+            <label class="nut" for="h-invert">Invert</label>
+            <label class="nut" for="h-fliph">FlipH</label>
+            <label class="nut" for="h-flipv">FlipV</label>
+            <label class="nut" for="h-glow">Glow</label>
+            <label class="nut" for="h-shadow">Shadow</label>
+            <label class="nut" for="h-bold">Bold Shadow</label>
+            <label class="nut" for="h-drop">DropShadow</label>
+            <label class="nut" for="h-blur">Blur</label>
+            <label class="nut" for="h-wave">Wave</label>
+            <label class="nut" for="h-mask">Mask</label>
+            <label class="nut" for="h-alpha">Alpha</label>
+        </div>
+    </main>
+
+    <svg class="bo-loc-svg" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+        <filter id="song">
+            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.035" numOctaves="2" seed="7" result="nhieu-loan"></feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="nhieu-loan" scale="22" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+        </filter>
+    </svg>
+</body>
+</html>

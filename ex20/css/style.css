@@ -1,0 +1,202 @@
+:root {
+    --mau-nen-trang: #0d1117;
+    --mau-nen-khung: #1c2226;
+    --mau-nen-nut: #2a3138;
+    --mau-nen-nut-gach: #38424c;
+    --mau-vi-nut: #3b444d;
+    --mau-chu-nut: #dbe4ee;
+    --mau-nut-chon: #d6e1fd;
+    --mau-chu-tren-nut-chon: #1c2226;
+    --mau-vang-dong: #ffd77a;
+    --rong-khung: 520px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-color: var(--mau-nen-trang);
+    color: var(--mau-chu-nut);
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+.thi-nghiem {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.tieu-de {
+    margin: 0 0 20px;
+    font-size: 24px;
+    text-align: center;
+    color: var(--mau-nut-chon);
+}
+
+.lua-chon {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.khung-anh {
+    width: var(--rong-khung);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--mau-nen-khung);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.anh-hoa {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+    transform-origin: center;
+    transition: filter 0.45s ease, transform 0.45s ease;
+}
+
+.chu-nghe {
+    margin: 16px 0 4px;
+    font-size: 28px;
+    font-style: italic;
+    letter-spacing: 1px;
+    background-image: linear-gradient(90deg, #6b4e10, #f7e08a, var(--mau-vang-dong), #fff6c9, #8a6a16);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 22px auto 0;
+}
+
+.nut {
+    padding: 8px 14px;
+    background-color: var(--mau-nen-nut);
+    border: 1px solid var(--mau-vi-nut);
+    border-radius: 8px;
+    color: var(--mau-chu-nut);
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nut:hover {
+    background-color: var(--mau-nen-nut-gach);
+}
+
+#h-gray:checked ~ .khung-anh .anh-hoa {
+    filter: grayscale(1);
+}
+
+#h-xray:checked ~ .khung-anh .anh-hoa {
+    filter: invert(1) grayscale(1);
+}
+
+#h-invert:checked ~ .khung-anh .anh-hoa {
+    filter: invert(1);
+}
+
+#h-fliph:checked ~ .khung-anh .anh-hoa {
+    transform: scaleX(-1);
+}
+
+#h-flipv:checked ~ .khung-anh .anh-hoa {
+    transform: scaleY(-1);
+}
+
+#h-glow:checked ~ .khung-anh .anh-hoa {
+    filter: drop-shadow(0 0 14px #ffd700);
+}
+
+#h-shadow:checked ~ .khung-anh .anh-hoa {
+    filter: drop-shadow(0 6px 12px rgba(255, 120, 120, 0.65));
+}
+
+#h-bold:checked ~ .khung-anh .anh-hoa {
+    filter: drop-shadow(8px 8px 0 #b91c1c);
+}
+
+#h-drop:checked ~ .khung-anh .anh-hoa {
+    filter: drop-shadow(18px 22px 26px rgba(255, 90, 90, 0.55));
+}
+
+#h-blur:checked ~ .khung-anh .anh-hoa {
+    filter: blur(3px);
+}
+
+#h-wave:checked ~ .khung-anh .anh-hoa {
+    filter: url(#song);
+    transform: skewX(6deg);
+}
+
+#h-mask:checked ~ .khung-anh .anh-hoa {
+    filter: contrast(1.8) brightness(0.85);
+}
+
+#h-alpha:checked ~ .khung-anh .anh-hoa {
+    filter: opacity(0.4);
+}
+
+#h-gray:checked ~ .thanh-nut .nut[for="h-gray"],
+#h-xray:checked ~ .thanh-nut .nut[for="h-xray"],
+#h-invert:checked ~ .thanh-nut .nut[for="h-invert"],
+#h-fliph:checked ~ .thanh-nut .nut[for="h-fliph"],
+#h-flipv:checked ~ .thanh-nut .nut[for="h-flipv"],
+#h-glow:checked ~ .thanh-nut .nut[for="h-glow"],
+#h-shadow:checked ~ .thanh-nut .nut[for="h-shadow"],
+#h-bold:checked ~ .thanh-nut .nut[for="h-bold"],
+#h-drop:checked ~ .thanh-nut .nut[for="h-drop"],
+#h-blur:checked ~ .thanh-nut .nut[for="h-blur"],
+#h-wave:checked ~ .thanh-nut .nut[for="h-wave"],
+#h-mask:checked ~ .thanh-nut .nut[for="h-mask"],
+#h-alpha:checked ~ .thanh-nut .nut[for="h-alpha"] {
+    background-color: var(--mau-nut-chon);
+    border-color: var(--mau-nut-chon);
+    color: var(--mau-chu-tren-nut-chon);
+    font-weight: 700;
+    box-shadow: 0 0 12px rgba(214, 225, 253, 0.45);
+}
+
+.lua-chon:focus-visible ~ .thanh-nut {
+    outline: 2px dashed var(--mau-nut-chon);
+    outline-offset: 6px;
+}
+
+.bo-loc-svg {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .khung-anh {
+        padding: 12px;
+    }
+
+    .chu-nghe {
+        font-size: 22px;
+    }
+
+    .nut {
+        padding: 7px 11px;
+        font-size: 13px;
+    }
+}
