@@ -1,0 +1,134 @@
+/* ============================
+   Bài 12: Ứng dụng In lịch tờ theo Ngày - Tháng - Năm
+   ============================ */
+
+:root {
+    --mau-do: #C62828;
+    --mau-xanh: #1565C0;
+    --mau-vien-lich: #cccccc;
+    --rong-khung: 420px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    font-family: "Times New Roman", "Segoe UI", serif;
+}
+
+.khung-bai {
+    width: var(--rong-khung);
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 22px 20px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* --- Tờ lịch bloc --- */
+
+.toi-lich {
+    border: 1px solid var(--mau-vien-lich);
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.toi-lich .nam {
+    color: var(--mau-do);
+    font-size: 14px;
+}
+
+.toi-lich .thang {
+    color: var(--mau-xanh);
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.toi-lich .ngay {
+    color: var(--mau-do);
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin: 4px 0;
+}
+
+.toi-lich .thu {
+    color: var(--mau-xanh);
+    font-size: 18px;
+}
+
+/* --- Dòng lời chào --- */
+
+.chao {
+    color: var(--mau-do);
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    margin: 16px 0;
+}
+
+/* --- Biểu mẫu tra cứu --- */
+
+#form-lich {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--mau-xanh);
+    border-radius: 8px;
+    padding: 14px 12px;
+}
+
+.truong {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    font-size: 15px;
+}
+
+.truong input {
+    width: 72px;
+    padding: 5px 6px;
+    text-align: center;
+    border: 1px solid var(--mau-vien-lich);
+    border-radius: 4px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.truong input:focus {
+    outline: none;
+    border-color: var(--mau-xanh);
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.15);
+}
+
+.nut-in {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #546e7a;
+    color: #ffffff;
+    font-size: 15px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.nut-in:hover {
+    background-color: #455a64;
+}
+
+@media screen and (max-width: 600px) {
+    .toi-lich .ngay {
+        font-size: 44px;
+    }
+}
